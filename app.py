@@ -3,14 +3,17 @@ import joblib
 import pandas as pd
 import streamlit as st
 from data import OUTPUT
-from train import explain, predict
+from train import build, explain, predict
 from portfolio_ui import show
 
 st.set_page_config(page_title="CreditIQ", layout="wide", page_icon="📊")
 
 
-@st.cache_resource
+@st.cache_resource(show_spinner="Preparing the synthetic credit portfolio…")
 def load():
+    required = ["models.joblib", "report.json", "credit.duckdb"]
+    if not all((OUTPUT / name).is_file() for name in required):
+        build()
     return (joblib.load(OUTPUT / "models.joblib"),
             json.loads((OUTPUT / "report.json").read_text(encoding="utf-8")))
 
