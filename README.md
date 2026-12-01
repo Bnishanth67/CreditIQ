@@ -4,7 +4,11 @@ CreditIQ is an independent portfolio project about short-term construction credi
 
 ![CreditIQ decision simulator](screenshots/decision.png)
 
-## Run the demo
+## Live demo
+
+[Open CreditIQ in your browser](https://creditiq-construction.streamlit.app/). No account or installation is required.
+
+## Run locally
 
 Use Python 3.12. From this folder, create a virtual environment and install the pinned dependencies.
 
