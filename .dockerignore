@@ -1,0 +1,8 @@
+.venv*
+.uv-cache
+generated
+__pycache__
+.pytest_cache
+screenshots
+validation-local
+*.zip

@@ -1,0 +1,5 @@
+# CreditIQ product requirements
+
+Independent synthetic-data demo for commercial construction working-capital credit. A reviewer can score an application, compare three models, inspect explanations and trace portfolio figures back to SQL. The modeled event is principal unpaid 90 days after origination on a 60-day obligation. All applications originate in the simulation, so the experiment cannot estimate how a change in approval policy would alter applicant mix.
+
+V1 acceptance requires three models scored on the same chronological holdout, strict point-in-time availability, label maturity at each decision boundary, additive SHAP, repeatable source data and a working simulator. Predictive skill is demonstrated if the selected model beats a constant training-rate baseline on holdout Brier score and has AUC above 0.60. V2 requires right-censored payment timing, reconciled exposure and vintage counts, matched consecutive-month transitions and monotone stress loss. V3 is optional. Public publication requires destination approval.
